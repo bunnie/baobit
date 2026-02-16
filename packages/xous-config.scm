@@ -14,9 +14,9 @@
 ;; GitHub owner (user or org)
 ;;(define %xous-owner "betrusted-io")
 (define %xous-owner "sbellem")
-(define %xous-git-describe "v0.10.0-55-ga902b545e")
-(define %xous-commit "a902b545e30646f04441f716900ca7b0f5b5f165")
-(define %xous-guix-hash "1mfcvf7ixnpr4a1hrwq580hirpy0gv6q3csyj5g8kjzprbf9aka1")
+(define %xous-git-describe "v0.10.0-60-geb2e37063")
+(define %xous-commit "eb2e370632f4e9c80a36ba374032d268a66bed4f")
+(define %xous-guix-hash "1ylzls6v4y5gbjx4yibkg5ndd90h4rlcvmdagkdkapa7wmhw8dbx")
 
 ;; Rust toolchain version (e.g., "1.90", "1.91")
 ;; Package modules resolve this to rust-X.YZ
